@@ -1,0 +1,1154 @@
+# Copyright (C) 2026 MhrTheme
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mhr Foyerly - Client Portal 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: mhr-foyerly-client-portal\n"
+
+#: blocks/portal/editor.js:10
+msgid "Mhr Foyerly portal"
+msgstr ""
+
+#: blocks/portal/editor.js:11
+msgid "Visitors see a sign-in form here. Signed-in clients see their projects. Preview it on the live page."
+msgstr ""
+
+#: includes/class-foyerly-admin.php:52 includes/class-foyerly-admin.php:52 includes/class-foyerly-admin.php:104
+msgid "Mhr Foyerly"
+msgstr ""
+
+#: includes/class-foyerly-admin.php:53 includes/class-foyerly-admin.php:53 includes/class-foyerly-i18n.php:37
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-foyerly-admin.php:54 includes/class-foyerly-admin.php:54 includes/class-foyerly-i18n.php:38
+msgid "Projects"
+msgstr ""
+
+#: includes/class-foyerly-admin.php:55 includes/class-foyerly-admin.php:55 includes/class-foyerly-i18n.php:39
+msgid "Clients"
+msgstr ""
+
+#: includes/class-foyerly-admin.php:56 includes/class-foyerly-admin.php:56 includes/class-foyerly-admin.php:88
+msgid "Settings"
+msgstr ""
+
+#: includes/class-foyerly-admin.php:89
+msgid "Get Pro"
+msgstr ""
+
+#: includes/class-foyerly-admin.php:105
+msgid "Please turn on JavaScript to use Foyerly."
+msgstr ""
+
+#: includes/class-foyerly-data.php:71
+msgid "Planning"
+msgstr ""
+
+#: includes/class-foyerly-data.php:72
+msgid "In progress"
+msgstr ""
+
+#: includes/class-foyerly-data.php:73
+msgid "In review"
+msgstr ""
+
+#: includes/class-foyerly-data.php:74
+msgid "On hold"
+msgstr ""
+
+#: includes/class-foyerly-data.php:75 includes/class-foyerly-i18n.php:139
+msgid "Completed"
+msgstr ""
+
+#: includes/class-foyerly-data.php:90
+msgid "Former user"
+msgstr ""
+
+#: includes/class-foyerly-data.php:313
+msgid "The project could not be saved."
+msgstr ""
+
+#: includes/class-foyerly-data.php:315
+msgid "Project \"%s\" was created"
+msgstr ""
+
+#: includes/class-foyerly-data.php:329 includes/class-foyerly-rest.php:323 includes/class-foyerly-rest.php:458
+msgid "Project not found."
+msgstr ""
+
+#: includes/class-foyerly-data.php:339
+msgid "Status changed to %s"
+msgstr ""
+
+#: includes/class-foyerly-data.php:349
+msgid "Milestone \"%s\" reached"
+msgstr ""
+
+#: includes/class-foyerly-data.php:368
+msgid "Please enter a project title."
+msgstr ""
+
+#: includes/class-foyerly-data.php:375
+msgid "Please choose a client."
+msgstr ""
+
+#: includes/class-foyerly-data.php:517
+msgid "Please write a message first."
+msgstr ""
+
+#: includes/class-foyerly-data.php:531
+msgid "Sent a message"
+msgstr ""
+
+#: includes/class-foyerly-data.php:651
+msgid "Please enter a task name."
+msgstr ""
+
+#: includes/class-foyerly-data.php:666
+msgid "Added task \"%s\""
+msgstr ""
+
+#: includes/class-foyerly-data.php:694
+msgid "Completed task \"%s\""
+msgstr ""
+
+#: includes/class-foyerly-data.php:780 includes/class-foyerly-data.php:834
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/class-foyerly-data.php:783 includes/class-foyerly-data.php:838
+msgid "A user with this email address already exists."
+msgstr ""
+
+#: includes/class-foyerly-data.php:789
+msgid "Please enter the client name."
+msgstr ""
+
+#: includes/class-foyerly-data.php:828 includes/class-foyerly-rest.php:227 includes/class-foyerly-rest.php:247
+msgid "Client not found."
+msgstr ""
+
+#: includes/class-foyerly-files.php:118 includes/class-foyerly-rest.php:410
+msgid "No file was received."
+msgstr ""
+
+#: includes/class-foyerly-files.php:121
+msgid "The upload failed. The file may be larger than the server allows."
+msgstr ""
+
+#: includes/class-foyerly-files.php:124
+msgid "Invalid upload."
+msgstr ""
+
+#: includes/class-foyerly-files.php:128
+msgid "The file is empty."
+msgstr ""
+
+#: includes/class-foyerly-files.php:132
+msgid "This file is too large. The limit is %s."
+msgstr ""
+
+#: includes/class-foyerly-files.php:143 includes/class-foyerly-files.php:151
+msgid "This file type is not allowed."
+msgstr ""
+
+#: includes/class-foyerly-files.php:159
+msgid "The storage folder could not be created."
+msgstr ""
+
+#: includes/class-foyerly-files.php:195
+msgid "The file could not be saved."
+msgstr ""
+
+#: includes/class-foyerly-files.php:210
+msgid "Uploaded \"%s\""
+msgstr ""
+
+#: includes/class-foyerly-files.php:262
+msgid "This download link has expired. Please reload the page and try again."
+msgstr ""
+
+#: includes/class-foyerly-files.php:269 includes/class-foyerly-files.php:273
+msgid "File not found."
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:200
+msgid "This account is not a client"
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:201
+msgid "You are signed in, but this account does not have access to the client portal. Please sign in with the account your team invited."
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:203 includes/class-foyerly-i18n.php:43
+msgid "Sign out"
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:210
+msgid "You are signed in as a team member"
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:211
+msgid "Clients see their projects here. Manage clients, projects, files and invoices from your dashboard."
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:213
+msgid "Open the dashboard"
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:219
+msgid "Please turn on JavaScript to use the client portal."
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:268
+msgid "Sign in to your portal"
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:269
+msgid "Files, messages, tasks and invoices for your projects, all in one place."
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:271
+msgid "That email or password did not work. Please try again."
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:274
+msgid "Email or username"
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:276
+msgid "Password"
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:279
+msgid "Keep me signed in"
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:280
+msgid "Forgot password?"
+msgstr ""
+
+#: includes/class-foyerly-frontend.php:283
+msgid "Sign in"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:22
+msgid "Pro version"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:23
+msgid "Get more from your client portal"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:24
+msgid "Upgrade to the Pro version to bill and approve work in the same place."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:25
+msgid "Invoices with payment links"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:26
+msgid "File approvals"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:27
+msgid "Client onboarding questions"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:28
+msgid "Get the Pro version"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:29
+msgid "Live preview"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:30
+msgid "Hide this card"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:31
+msgid "Add a client, then start a project to share files and tasks with them."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:32
+msgid "All files, messages and tasks in this project will be permanently deleted."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:33
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:34
+msgid "Just now"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:35
+msgid "Close"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:36
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:41 includes/class-foyerly-privacy.php:63
+msgid "Client portal"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:42
+msgid "View portal"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:45
+msgid "%s tasks for you"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:47
+msgid "No activity yet"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:48
+msgid "Updates will appear here as work progresses."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:49
+msgid "Your client portal"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:51
+msgid "Welcome back, %s"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:52
+msgid "Tasks for you"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:53
+msgid "Your projects"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:54
+msgid "No projects yet"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:55
+msgid "When your team starts a project for you, it will appear here."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:56
+msgid "Recent activity"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:57
+msgid "We could not load your portal"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:58
+msgid "Overview"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:60
+msgid "Good to see you, %s"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:61
+msgid "Here is what is happening across your client work today."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:62
+msgid "New project"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:63
+msgid "Add client"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:64
+msgid "Active projects"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:66
+msgid "%s in total"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:68
+msgid "Open tasks"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:70
+msgid "%s overdue"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:71
+msgid "None overdue"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:73
+msgid "Projects by status"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:74
+msgid "Recently updated"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:75
+msgid "All projects"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:76
+msgid "Create your first project"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:77
+msgid "Add your first client"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:78
+msgid "Latest activity"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:79
+msgid "Could not load the dashboard"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:80
+msgid "Everything you are working on for your clients."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:81
+msgid "Search projects…"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:82
+msgid "All"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:83
+msgid "No projects found"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:84
+msgid "Try a different search or filter."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:85
+msgid "Create a project to start sharing work with a client."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:86
+msgid "Project not available"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:87
+msgid "Back to projects"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:88 includes/class-foyerly-privacy.php:120
+msgid "Status"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:89
+msgid "Edit"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:91
+msgid "Due %s"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:93
+msgid "%s% complete"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:94
+msgid "Could not load this section"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:96
+msgid "1 open task"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:98
+msgid "%s open tasks"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:99
+msgid "1 task is waiting for you"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:101
+msgid "%s tasks are waiting for you"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:102
+msgid "Mark as not done"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:103
+msgid "Mark as done"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:104
+msgid "Remove"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:105
+msgid "No milestones yet"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:106
+msgid "Break the project into steps so your client can follow along."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:107
+msgid "Your team will add the key steps here."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:108
+msgid "Add a milestone, for example \"Design approved\""
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:109
+msgid "Due date"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:110
+msgid "Add"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:111
+msgid "About this project"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:112
+msgid "No description yet."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:113
+msgid "Milestones"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:114
+msgid "No due date set"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:115
+msgid "Needs attention"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:116
+msgid "What is next for you"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:117
+msgid "You are all caught up."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:118
+msgid "Drop files here or click to upload"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:120
+msgid "Up to %s per file"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:121
+msgid "Download"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:122
+msgid "Delete"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:123
+msgid "No files yet"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:124
+msgid "Upload documents, designs or anything you want to share."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:125
+msgid "Files shared by your team will appear here."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:126
+msgid "Team"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:127
+msgid "No messages yet"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:128
+msgid "Start the conversation below."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:129
+msgid "Write a message…"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:130
+msgid "Send"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:131
+msgid "You"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:132
+msgid "Mark as open"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:133
+msgid "Overdue"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:134
+msgid "Add a task"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:135
+msgid "For the client"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:136
+msgid "For the team"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:137
+msgid "Open"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:138
+msgid "Nothing to do right now"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:141
+msgid "People who can sign in to your portal."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:142
+msgid "Search clients…"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:143
+msgid "No clients found"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:144
+msgid "No clients yet"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:145
+msgid "Add a client to give them their own private portal."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:146
+msgid "No company"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:148
+msgid "%s projects"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:150
+msgid "Last seen %s"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:151
+msgid "Never signed in"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:152
+msgid "Project"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:153
+msgid "Send sign-in email"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:154
+msgid "First name"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:155
+msgid "Last name"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:156
+msgid "Email"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:157 includes/class-foyerly-privacy.php:87
+msgid "Company"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:158 includes/class-foyerly-privacy.php:91
+msgid "Phone"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:159
+msgid "Email sign-in details"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:160
+msgid "They get a link to choose a password and open the portal."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:161
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:162
+msgid "Edit client"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:163
+msgid "Add a client first"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:164
+msgid "Projects belong to a client. Add your first client, then create the project."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:165
+msgid "Project title"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:166
+msgid "Client"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:167
+msgid "Choose a client…"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:168
+msgid "Start date"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:169
+msgid "Description"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:170
+msgid "What is this project about?"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:171
+msgid "Progress (%)"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:172
+msgid "Used when there are no milestones. With milestones, progress is calculated for you."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:173
+msgid "Create project"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:174
+msgid "Edit project"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:175
+msgid "None"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:176
+msgid "Brand your portal and choose how it behaves."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:177
+msgid "Brand"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:178
+msgid "How your clients see your portal."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:179
+msgid "Brand name"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:180
+msgid "Accent colour"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:181
+msgid "Logo"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:182
+msgid "Choose"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:183
+msgid "Shown in the portal header and in emails. Leave empty for the default mark."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:184
+msgid "Welcome message"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:185
+msgid "Shown at the top of the client home screen."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:186
+msgid "Portal access"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:187
+msgid "What clients can do and where they land."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:188
+msgid "Clients can send messages"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:189
+msgid "Clients can upload files"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:190
+msgid "Hide the WordPress toolbar from clients"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:191
+msgid "Show profile pictures"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:192
+msgid "Loads pictures from the WordPress avatar service (Gravatar by default), which receives a hash of the email address."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:193
+msgid "Keep clients out of the WordPress admin"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:194
+msgid "Clients are sent to the portal if they open /wp-admin."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:195
+msgid "Maximum upload size (MB)"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:197
+msgid "Your server limit is %s."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:198
+msgid "Email notifications"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:199
+msgid "Invoices"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:200
+msgid "Client onboarding"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:201
+msgid "Data"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:202
+msgid "Delete all Mhr Foyerly data when the plugin is deleted"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:203
+msgid "Projects, messages, files and settings. This cannot be undone."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:204
+msgid "Portal page"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:205
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:206
+msgid "Could not load settings"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:207
+msgid "Done"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:208
+msgid "Failed"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:209
+msgid "Upload failed"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:210
+msgid "Task added"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:211
+msgid "Client updated"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:212
+msgid "Client added and sign-in email sent"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:213
+msgid "Client added"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:214
+msgid "Project updated"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:215
+msgid "Project created"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:216
+msgid "Settings saved"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:217
+msgid "Delete this project?"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:218
+msgid "Delete project"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:219
+msgid "Project deleted"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:220
+msgid "Sign-in email sent"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:221
+msgid "The email could not be sent"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:222
+msgid "Delete this client?"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:223
+msgid "Their account will be removed. Clients with projects cannot be deleted."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:224
+msgid "Delete client"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:225
+msgid "Client deleted"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:226
+msgid "No"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:227
+msgid "Delete this file?"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:228
+msgid "It will be permanently removed."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:229
+msgid "Delete file"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:230
+msgid "File deleted"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:231
+msgid "This cannot be undone."
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:232
+msgid "Choose a logo"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:233
+msgid "Status updated"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:234
+msgid "Files"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:235
+msgid "Messages"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:236
+msgid "Tasks"
+msgstr ""
+
+#: includes/class-foyerly-i18n.php:237
+msgid "Activity"
+msgstr ""
+
+#: includes/class-foyerly-install.php:47
+msgid "Portal client"
+msgstr ""
+
+#: includes/class-foyerly-install.php:55
+msgid "Client manager"
+msgstr ""
+
+#: includes/class-foyerly-install.php:81
+msgid "Client Portal"
+msgstr ""
+
+#: includes/class-foyerly-notify.php:30
+msgid "Your client portal at %s"
+msgstr ""
+
+#: includes/class-foyerly-notify.php:32
+msgid "Welcome, %s"
+msgstr ""
+
+#: includes/class-foyerly-notify.php:34
+msgid "Your private client portal is ready. Choose a password to sign in and see your projects, files, messages and tasks in one place."
+msgstr ""
+
+#: includes/class-foyerly-notify.php:36
+msgid "Your portal address: %s"
+msgstr ""
+
+#: includes/class-foyerly-notify.php:38
+msgid "Set your password"
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:64
+msgid "When you sign in to the client portal we store your name, email address, company, phone number, the messages you send and the files you upload. Files are kept in a private folder and are only available to you and our team."
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:65
+msgid "If profile pictures are turned on in the portal settings, a hash of your email address is sent to the WordPress avatar service (Gravatar by default) to load your picture. They are off by default."
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:97
+msgid "Client portal profile"
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:112
+msgid "Client portal projects"
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:116
+msgid "Title"
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:124
+msgid "Created"
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:141
+msgid "Client portal messages"
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:145
+msgid "Message"
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:149
+msgid "Sent"
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:166
+msgid "Client portal files"
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:170
+msgid "File name"
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:174
+msgid "Size (bytes)"
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:178
+msgid "Uploaded"
+msgstr ""
+
+#: includes/class-foyerly-privacy.php:239
+msgid "Projects linked to this client were kept for accounting purposes."
+msgstr ""
+
+#: includes/class-foyerly-rest.php:104
+msgid "You do not have access to this project."
+msgstr ""
+
+#: includes/class-foyerly-rest.php:230
+msgid "This client still has projects. Delete or move those projects first."
+msgstr ""
+
+#: includes/class-foyerly-rest.php:371
+msgid "Messages are turned off."
+msgstr ""
+
+#: includes/class-foyerly-rest.php:406
+msgid "Uploads are turned off."
+msgstr ""
+
+#: includes/class-foyerly-rest.php:425
+msgid "You do not have access to this file."
+msgstr ""
+
+#: includes/class-foyerly-rest.php:428
+msgid "You can only remove your own files."
+msgstr ""
+
+#: includes/class-foyerly-rest.php:473
+msgid "You do not have access to this task."
+msgstr ""
+
+#: includes/class-foyerly-rest.php:478
+msgid "This task belongs to the team."
+msgstr ""
+
+#: includes/class-foyerly-settings.php:27
+msgid "Everything for your project lives here: files, messages and tasks."
+msgstr ""
+
+#: mhr-foyerly-client-portal.php:84
+msgid "This plugin is switched off because the Pro version is active. Your projects, clients and settings are shared, so you can deactivate and delete this plugin."
+msgstr ""
+
+
+#: includes/class-foyerly-review.php
+msgid "Pro version available. Get invoices, file approvals, onboarding questions and email notifications."
+msgstr ""
+
+#: includes/class-foyerly-review.php
+msgid "View Pro version"
+msgstr ""
+
+#: includes/class-foyerly-review.php
+msgid "Don't show again"
+msgstr ""
+
+#: includes/class-foyerly-review.php
+msgid "If you find it useful, please consider leaving a 5-star review. Your feedback helps us improve."
+msgstr ""
+
+#: includes/class-foyerly-review.php
+msgid "Review now"
+msgstr ""

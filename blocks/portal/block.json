@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "foyerly/portal",
+	"title": "Client Portal",
+	"category": "widgets",
+	"icon": "id-alt",
+	"description": "Shows the client portal: sign-in for visitors and projects, files, messages, and tasks for clients.",
+	"keywords": [ "client", "portal", "projects", "workspace" ],
+	"textdomain": "mhr-foyerly-client-portal",
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./editor.js"
+}
